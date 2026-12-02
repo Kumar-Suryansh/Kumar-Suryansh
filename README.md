@@ -6,7 +6,6 @@
 
 Building with code, exploring AI, and solving problems one step at a time.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kumar--Suryansh-181717?style=for-the-badge&logo=github)](https://github.com/Kumar-Suryansh)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Kr__Suryansh-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Kr_Suryansh/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/Kumar-Suryansh)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarsuryansh04@gmail.com)
