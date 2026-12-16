@@ -84,18 +84,27 @@ Building with code, exploring AI, and solving problems one step at a time.
 
 ## 🏙️ Contribution City
 
-*A year of commits, built as a city.*
+*My last 12 months of contributions as an animated 3D city, one building per day.*
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution city" width="100%" />
-
-<sub>Every building represents a day. Taller buildings mean more contributions.</sub>
+[![Animated 3D city of my last 12 months of contributions, with commits, pull requests, stars, forks, repos, best streak and top languages](profile/city-3d.svg)](profile/city-3d.svg)
 
 </div>
 
 ---
 
+## 🐟 The Hungry Fish
+
+*A fish swims through the empty days of my contribution graph and eats the food in them. Every day I showed up stays.*
+
+<div align="center">
+
+[![Fish tank: a fish eats the food in the empty days of my contribution graph while the days with contributions stay](profile/fish.svg)](profile/fish.svg)
+
+</div>
+
+---
 
 ## 🧩 LeetCode Activity
 
